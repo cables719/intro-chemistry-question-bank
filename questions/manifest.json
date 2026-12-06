@@ -1,0 +1,79 @@
+{
+  "formatVersion": 1,
+  "questions": 1522,
+  "diagrams": 730,
+  "topics": [
+    {
+      "topic": "atomic",
+      "title": "Atomic structure and periodic trends",
+      "path": "questions/atomic.json",
+      "questions": 205,
+      "bytes": 405255,
+      "sha256": "54f458301047d06bf90a65352313cd9df2f4431a7ef94f71e5e35a0ef4134332"
+    },
+    {
+      "topic": "composition",
+      "title": "Composition and chemical formulas",
+      "path": "questions/composition.json",
+      "questions": 262,
+      "bytes": 222012,
+      "sha256": "97687758c5b6199c93d28c7bbf82d413f6ba063ca0979a059b7c24985cd38e7b"
+    },
+    {
+      "topic": "naming",
+      "title": "Nomenclature and ions",
+      "path": "questions/naming.json",
+      "questions": 269,
+      "bytes": 348636,
+      "sha256": "6e89e5358bb311186205a0a4596d3417d45c8e12f7c412e2051f2e33cc4c9422"
+    },
+    {
+      "topic": "bonding",
+      "title": "Bonding and dipoles",
+      "path": "questions/bonding.json",
+      "questions": 114,
+      "bytes": 174028,
+      "sha256": "4b0c96dc12debb5f038c585a14d5af05a41586bf075bd27ca7f9d23b553d403a"
+    },
+    {
+      "topic": "lewis",
+      "title": "Lewis structures",
+      "path": "questions/lewis.json",
+      "questions": 163,
+      "bytes": 1046539,
+      "sha256": "e535564f037e45e9ea9ae4f5202a10d8cad7ca8ac3fb924362bc355b4a7e8007"
+    },
+    {
+      "topic": "organic",
+      "title": "Skeletal structures",
+      "path": "questions/organic.json",
+      "questions": 97,
+      "bytes": 360100,
+      "sha256": "b2b8e9b393a109e0bb6c6c249e582f442ff6f5b0030e52db26a726992d3fa2cb"
+    },
+    {
+      "topic": "vsepr",
+      "title": "VSEPR",
+      "path": "questions/vsepr.json",
+      "questions": 106,
+      "bytes": 713494,
+      "sha256": "f319c17c79beaea83ed42fb662a6962ce36e8ac07190bbddc4b9195350997722"
+    },
+    {
+      "topic": "imf",
+      "title": "Intermolecular forces",
+      "path": "questions/imf.json",
+      "questions": 129,
+      "bytes": 437691,
+      "sha256": "e67b46318edda61fe0076400d17ba83121483c3e8eab68b823da244da9c67c0d"
+    },
+    {
+      "topic": "stoich",
+      "title": "Stoichiometry and units",
+      "path": "questions/stoich.json",
+      "questions": 177,
+      "bytes": 162466,
+      "sha256": "fe6723f84e865c101144098ba9382ff9442622ccc516a8dab3ecf5eab8d686ce"
+    }
+  ]
+}
