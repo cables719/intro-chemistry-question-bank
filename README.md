@@ -16,7 +16,7 @@ A collection of 1,522 introductory chemistry practice questions. Each question i
 
 ## Use the bank
 
-Each topic file is a UTF-8 JSON array. Fields shared by every question are `id`, `topic`, `skill`, `difficulty`, `type`, `prompt`, `answer`, `solution`, and `explanation`. Types are `mc` (multiple-choice), `typed` (write an answer), and `workout` (show your work). Some records also include accepted variants, numeric criteria, a rubric, or wrong-answer feedback.
+Each topic file is a UTF-8 JSON array. Fields shared by every question are `id`, `topic`, `type`, `prompt`, `answer`, `solution`, and `explanation`. Types are `mc` (multiple-choice), `typed` (write an answer), and `workout` (show your work). Some records also include skill and difficulty labels, accepted variants, numeric criteria, a rubric, or wrong-answer feedback.
 
 `visual` is the question diagram, `comparisonVisual` is an additional diagram, and `modelVisual` shows a worked answer. Each is a complete SVG string that can be saved as an `.svg` file. [The manifest](questions/manifest.json) lists counts and SHA-256 checksums for the topic files.
 
