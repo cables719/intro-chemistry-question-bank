@@ -1,0 +1,13 @@
+{
+  "name": "intro-chemistry-question-bank",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Introductory chemistry practice questions with answers, worked steps, and diagrams.",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

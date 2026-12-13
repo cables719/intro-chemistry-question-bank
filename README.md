@@ -20,6 +20,14 @@ Each topic file is a UTF-8 JSON array. Fields shared by every question are `id`,
 
 `visual` is the question diagram, `comparisonVisual` is an additional diagram, and `modelVisual` shows a worked answer. Each is a complete SVG string that can be saved as an `.svg` file. [The manifest](questions/manifest.json) lists counts and SHA-256 checksums for the topic files.
 
+## Validate the bank
+
+Run the test suite with Node (18 or newer). It verifies that every topic file parses, that each record keeps its required fields and a well-formed `id`, that multiple-choice answers match their options, that `numeric` grading objects and diagram fields are shaped correctly, and that the [manifest](questions/manifest.json) agrees with the data. It installs nothing and runs in seconds.
+
+```
+node --test
+```
+
 ## Help improve it
 
 Pick a few questions and solve them from the prompt, choices, and any question diagrams. Then check the answer and worked steps. Wrong keys, missing assumptions, ambiguous units, and valid answers the key overlooks are all useful findings.
